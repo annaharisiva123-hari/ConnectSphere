@@ -1,0 +1,21 @@
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Spring Boot
+backend/target/
+backend/.env
+backend/.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local uploads and error logs
+backend/uploads/
+backend/startup-error.txt
